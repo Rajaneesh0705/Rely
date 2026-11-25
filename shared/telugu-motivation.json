@@ -1,0 +1,116 @@
+[
+  {
+    "id": "start_1",
+    "trigger": "SESSION_START",
+    "text": "Paper rocket ready! Phone ni pakkana petti, oka 25 nimishalu mass focus cheddam.",
+    "englishHint": "Paper rocket ready! Put the phone aside and do a solid 25 minutes of focus."
+  },
+  {
+    "id": "start_2",
+    "trigger": "SESSION_START",
+    "text": "Ee session lo distraction ki entry ledu. Nee future self neeku thank you cheptundi!",
+    "englishHint": "No entry for distractions in this session. Your future self will thank you!"
+  },
+  {
+    "id": "start_3",
+    "trigger": "SESSION_START",
+    "text": "Start button nokkesav ga, inka venakki choodaku. Slow and steady ga kummey!",
+    "englishHint": "You hit start—no looking back now. Go steady and crush it!"
+  },
+  {
+    "id": "complete_1",
+    "trigger": "SESSION_COMPLETE",
+    "text": "Super ra! Oka clean focus session complete chesav—nee paper rocket safe ga land ayindi.",
+    "englishHint": "Awesome! You completed a clean focus session—your paper rocket landed safely."
+  },
+  {
+    "id": "complete_2",
+    "trigger": "SESSION_COMPLETE",
+    "text": "Reels scrolling kakunda real work chesav. Take a deep breath, you earned this calm!",
+    "englishHint": "Real work instead of endless scrolling. Take a deep breath, you earned this calm!"
+  },
+  {
+    "id": "complete_3",
+    "trigger": "SESSION_COMPLETE",
+    "text": "Chitti chitti steps tho pedda habit build avutundi. Well done, champion!",
+    "englishHint": "Big habits are built with small steps. Well done, champion!"
+  },
+  {
+    "id": "streak_kept_1",
+    "trigger": "STREAK_KEPT",
+    "text": "Streak continue avutundi! Roju oka paper plane la consistency tho egurutunnav.",
+    "englishHint": "Streak continues! You're flying with daily consistency like a paper plane."
+  },
+  {
+    "id": "streak_kept_2",
+    "trigger": "STREAK_KEPT",
+    "text": "Daily streak safe! Consistency ante ide—chinna roju kooda zero avvanivvaledu.",
+    "englishHint": "Daily streak safe! That's real consistency—not letting even a busy day drop to zero."
+  },
+  {
+    "id": "streak_kept_3",
+    "trigger": "STREAK_KEPT",
+    "text": "Wah! Nee streak chart chustunte manchi filter coffee taaginantha satisfaction undi.",
+    "englishHint": "Nice! Seeing your streak chart feels as satisfying as a great filter coffee."
+  },
+  {
+    "id": "streak_lost_1",
+    "trigger": "STREAK_LOST",
+    "text": "Parledu le, oka roju miss ayite em kadu. Kotha paper tho malli fresh ga start cheddam!",
+    "englishHint": "It's okay, missing a day happens. Let's start fresh with a clean sheet of paper!"
+  },
+  {
+    "id": "streak_lost_2",
+    "trigger": "STREAK_LOST",
+    "text": "Streak break ayindi kani nee effort zero kadu. Today's one session restarts the flight!",
+    "englishHint": "The streak reset, not your effort. One session today restarts the flight!"
+  },
+  {
+    "id": "resist_break_1",
+    "trigger": "RESIST_EXTRA_BREAK",
+    "text": "Breaks anni ayipoyayi boss! Inka konchem sepu hold chey, finish line daggarlone undi.",
+    "englishHint": "All breaks used up, boss! Hold on a little longer, the finish line is close."
+  },
+  {
+    "id": "resist_break_2",
+    "trigger": "RESIST_EXTRA_BREAK",
+    "text": "Oka extra break aashani aapav—adi nijamaina self-control. Focus mode lo continue avvu!",
+    "englishHint": "You resisted the urge for an extra break—that's real self-control. Keep going!"
+  },
+  {
+    "id": "override_1",
+    "trigger": "POST_OVERRIDE",
+    "text": "Emergency override use chesav—no guilt. Urgent pani ayyaka malli calm ga focus ki ra.",
+    "englishHint": "Used emergency override—no guilt. Handle what's urgent, then return calmly to focus."
+  },
+  {
+    "id": "override_2",
+    "trigger": "POST_OVERRIDE",
+    "text": "Life happens! Override record chesam, kani nee next session eppudaina ready ga untundi.",
+    "englishHint": "Life happens! We logged the override, and your next session is ready whenever you are."
+  },
+  {
+    "id": "reel_50_1",
+    "trigger": "REEL_MILESTONE",
+    "text": "50 reels mark daatindi! Thumb ki konchem rest ivvu babu, kallu kooda paper rocket la relax avvali.",
+    "englishHint": "Crossed a 50-reel milestone! Give your thumb a rest and let your eyes relax."
+  },
+  {
+    "id": "reel_50_2",
+    "trigger": "REEL_MILESTONE",
+    "text": "Inko 50 short videos ayipoyayi—scroll chestunte time flight ekkesindi! Water taagi break teesko.",
+    "englishHint": "Another 50 short videos done—time flew while scrolling! Drink some water and pause."
+  },
+  {
+    "id": "reel_50_3",
+    "trigger": "REEL_MILESTONE",
+    "text": "Half-century kottav kani idi cricket kaadu, Reels! Ippudaina oka 5-minute pause teesko.",
+    "englishHint": "You hit a half-century, but this isn't cricket—it's Reels! Take a 5-minute pause now."
+  },
+  {
+    "id": "reel_350_1",
+    "trigger": "REEL_LIMIT_REACHED",
+    "text": "350 guardrail reach ayindi! PaperFlight runway close chestundi—inka real life loki landing time.",
+    "englishHint": "350 guardrail reached! PaperFlight is closing the runway—time to land back in real life."
+  }
+]

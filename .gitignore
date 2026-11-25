@@ -1,0 +1,28 @@
+# Secrets, keystores, and local environment
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+local.properties
+.env
+.env.*
+*.secret
+credentials*.json
+google-services.json
+
+# APK / AAB artifacts (including reference APKs in saved-projects/)
+*.apk
+*.aab
+
+# Gradle & Android build outputs
+android/.gradle/
+android/build/
+android/app/build/
+**/build/
+android/.idea/
+*.iml
+
+# Xcode & iOS build outputs
+ios/DerivedData/
+ios/*.xcuserstate
+ios/xcuserdata/

@@ -1,0 +1,42 @@
+{
+  "brand": "PaperFlight",
+  "motif": "Warm archival paper with restrained paper-rocket accents",
+  "colors": {
+    "light": {
+      "paperCanvas": "#F7F3EA",
+      "paperSheet": "#FFFDF8",
+      "paperFold": "#EDE6D6",
+      "inkPrimary": "#1E1B18",
+      "inkSecondary": "#5C554C",
+      "inkMuted": "#8B8275",
+      "hairlineBorder": "#DDD4C2",
+      "accentRocket": "#C4573A",
+      "accentSage": "#3F6E58",
+      "accentCobalt": "#2F5D8A"
+    },
+    "dark": {
+      "paperCanvas": "#171513",
+      "paperSheet": "#211E1B",
+      "paperFold": "#2B2723",
+      "inkPrimary": "#F2ECE1",
+      "inkSecondary": "#B8AFA2",
+      "inkMuted": "#857D72",
+      "hairlineBorder": "#35302A",
+      "accentRocket": "#E07356",
+      "accentSage": "#6FA389",
+      "accentCobalt": "#6C9BC9"
+    }
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 16,
+    "lg": 24,
+    "xl": 32
+  },
+  "cornerRadius": {
+    "sheet": 14,
+    "pill": 10,
+    "chip": 8
+  }
+}
