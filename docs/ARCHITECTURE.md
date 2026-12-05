@@ -91,3 +91,18 @@ Actual cross-device friend groups require a real authenticated remote backend. `
   - Refresh behavior: `updatePeriodMillis = 1800000` (30 minutes) plus `PaperFlightWidgetProvider.requestRefresh(context)` when sessions start/complete or groups change. Widgets are read-only summaries and do not enforce blocking.
 - **iOS (`ios/PaperFlight/PaperFlightWidget/PaperFlightWidget.swift`):**
   - `WidgetKit` `StaticConfiguration` supporting `.systemSmall` and `.systemMedium` families, reading shared App Group `UserDefaults(suiteName: "group.com.paperflight.app")` on a 30-minute timeline refresh budget.
+
+---
+
+## 7. Cross-Phone Invites, Daily Focus Ring & Usage Events (Enhancement Part 1 of 3)
+- **Firebase Cross-Phone Groups (`FirebaseCircleRepository.kt`, `firebase/`):**
+  - Product name is **Rely** across all user-facing UI, launcher label (`strings.xml`), notifications, widgets, and `rely://join?code=...` deep links (technical `applicationId` remains `com.paperflight.app` for upgrade compatibility).
+  - Uses Firebase Anonymous Auth (installation-bound temporary `uid`) and direct Cloud Firestore operations governed by `firebase/firestore.rules`; this Spark-plan setup does not use Cloud Functions.
+  - `firebase/firestore.rules` denies by default, restricts `/groups/{groupId}` and `/groups/{groupId}/summaries/{summaryId}` to members, and rejects raw app-by-app usage fields.
+  - `android/app/build.gradle.kts` conditionally applies `com.google.gms.google-services` only when `android/app/google-services.json` exists, keeping the app buildable and usable without Firebase config.
+  - `MainActivity` handles `rely://join?code=...` deep links (with `paperflight://join` fallback) and passes `pendingInviteCode` to `CircleScreen`.
+- **Daily Focus Goal & Ring (`FocusTimeAttribution.kt`, `PaperFlightStorage.kt`, `HomeScreen.kt`, `FocusScreen.kt`):**
+  - Active and completed focus intervals (`FocusInterval`) are split across local calendar days (`ZoneId.systemDefault()`) so sessions crossing local midnight or timezone changes attribute accurately, excluding breaks, paused time, and abandoned/overridden sessions.
+- **Usage Events Aggregator & Auto-Refresh (`UsageEventAggregator.kt`, `AndroidUsageAnalyzer.kt`, `InsightsRefreshWorker.kt`):**
+  - Replaces `INTERVAL_DAILY` bucket summation with `UsageEvents` interval clipping to `[localMidnight, now]` using a 12-hour pre-midnight lookback, handling repeated `ACTIVITY_RESUMED`, screen-off/lock, and open foreground intervals without double-counting.
+  - Refreshes automatically on `InsightsScreen` open, `ON_RESUME`, and best-effort hourly via WorkManager (`InsightsRefreshWorker`).

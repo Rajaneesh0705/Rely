@@ -88,29 +88,5 @@
     "trigger": "POST_OVERRIDE",
     "text": "Life happens! Override record chesam, kani nee next session eppudaina ready ga untundi.",
     "englishHint": "Life happens! We logged the override, and your next session is ready whenever you are."
-  },
-  {
-    "id": "reel_50_1",
-    "trigger": "REEL_MILESTONE",
-    "text": "50 reels mark daatindi! Thumb ki konchem rest ivvu babu, kallu kooda paper rocket la relax avvali.",
-    "englishHint": "Crossed a 50-reel milestone! Give your thumb a rest and let your eyes relax."
-  },
-  {
-    "id": "reel_50_2",
-    "trigger": "REEL_MILESTONE",
-    "text": "Inko 50 short videos ayipoyayi—scroll chestunte time flight ekkesindi! Water taagi break teesko.",
-    "englishHint": "Another 50 short videos done—time flew while scrolling! Drink some water and pause."
-  },
-  {
-    "id": "reel_50_3",
-    "trigger": "REEL_MILESTONE",
-    "text": "Half-century kottav kani idi cricket kaadu, Reels! Ippudaina oka 5-minute pause teesko.",
-    "englishHint": "You hit a half-century, but this isn't cricket—it's Reels! Take a 5-minute pause now."
-  },
-  {
-    "id": "reel_350_1",
-    "trigger": "REEL_LIMIT_REACHED",
-    "text": "350 guardrail reach ayindi! PaperFlight runway close chestundi—inka real life loki landing time.",
-    "englishHint": "350 guardrail reached! PaperFlight is closing the runway—time to land back in real life."
   }
 ]

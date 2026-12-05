@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Coral flame trail (#FF806A -> #FFB29D) -->
+    <path android:pathData="M48.5,62.5 L28.0,79.5 L39.5,64.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="48"
+                android:startY="63"
+                android:endX="28"
+                android:endY="80"
+                android:type="linear">
+                <item android:color="#FFFF806A" android:offset="0.0" />
+                <item android:color="#FFFFB29D" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- White folded paper rocket -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M31.2,56.4 L76.8,33.6 L62.4,75.6 L50.4,61.8 Z" />
+    <!-- Subtle inner fold crease -->
+    <path
+        android:fillColor="#FFA9E4F7"
+        android:pathData="M76.8,33.6 L50.4,61.8 L45.6,70.8 L46.8,59.4 Z" />
+</vector>

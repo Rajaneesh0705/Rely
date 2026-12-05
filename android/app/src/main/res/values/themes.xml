@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.PaperFlight" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Rely" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.Rely.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0B2A3D</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Rely</item>
+    </style>
 </resources>

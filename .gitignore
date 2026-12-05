@@ -19,6 +19,8 @@ android/.gradle/
 android/build/
 android/app/build/
 **/build/
+node_modules/
+firebase/functions/
 android/.idea/
 *.iml
 

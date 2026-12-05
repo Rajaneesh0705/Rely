@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">PaperFlight</string>
+    <string name="app_name">Rely</string>
+    <string name="accessibility_service_description">Counts new YouTube Shorts and Instagram Reels feed items locally on your phone. Rely never saves or uploads video titles, captions, or screen contents.</string>
+    <string name="widget_description">Shows your daily focus time, streak, Shorts/Reels count, and a quick Start Focus button.</string>
 </resources>

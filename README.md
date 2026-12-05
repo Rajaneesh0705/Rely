@@ -1,6 +1,6 @@
-# PaperFlight
+# Rely
 
-An original, paper-first focus and screen-habit companion for **Android** (priority) and **iPhone** (companion SwiftUI foundation), built with zero paywalls, zero subscriptions, and honest platform boundaries.
+An original, paper-first focus and screen-habit companion for **Android** (priority) and **iPhone** (companion SwiftUI foundation), built with zero paywalls, zero subscriptions, and honest platform boundaries. (Technical Android application ID remains `com.paperflight.app` for upgrade compatibility.)
 
 ## Repository Layout
 - `android/` — Native Android app (Kotlin, Jetpack Compose, Material 3, Gradle 8.9).
@@ -23,7 +23,17 @@ An original, paper-first focus and screen-habit companion for **Android** (prior
 - **Part 5 (Complete):**
   - **Android Home-Screen Widgets:** Configurable `PaperFlightWidgetProvider` + `WidgetConfigActivity` covering focus status, streak, usage summary, app limits, Shorts/Reels status (`Estimated` / `Unavailable`), next enabled schedule, and group competition summary, with deep-links into the matching PaperFlight tab.
   - **iOS SwiftUI Companion (`ios/`):** Complete SwiftUI source for `Home`, `Focus`, `Schedules`, `Limits`, `Circle`, `Reports`, `Settings`, and `WidgetKit` (`PaperFlightWidget.swift`), plus Xcode/FamilyControls setup guide in `ios/README.md` (requires macOS + Xcode to compile).
-  - **Local-Only Demo Boundary:** All friend groups use fictional local data (`LocalDemoCircleRepository`); cross-device syncing requires a real authenticated backend.
+- **Part 1 of 3 (New Enhancement Series — Complete):**
+  - **Cross-Phone Friend Invites (Firebase-Ready):** `FirebaseCircleRepository` uses Anonymous Auth and direct Cloud Firestore operations protected by `firebase/firestore.rules` (no Cloud Functions), with invite codes, `rely://join?code=...` deep links, Copy & Android Share Sheet actions, typed error states, and separation from local demo groups. Cross-phone invites require adding `android/app/google-services.json` and deploying the Firestore rules.
+  - **Daily Focus Goal & Ring:** Prominent circular progress ring on Home with today's focused time, editable daily goal (hours + minutes), 7-day progress row, custom Timer hours/minutes (rejecting `0m`), and midnight/timezone-safe interval attribution (`FocusTimeAttribution`) excluding breaks, pauses, and abandoned sessions.
+  - **Part 2 of 3 (UI Redesign — Complete):**
+    - **Dark-First Rely Theme:** Warm near-black canvas (`#131210`), soft dark cards (`#1C1A17`), ivory text (`#F5F0E6`), and restrained coral accent (`#E57A5C`) as the default theme, plus a redesigned high-contrast Light theme (`#FBF9F5` / `#FFFFFF`) and System option.
+    - **Simplified Navigation & Copy:** Renamed tabs to **Home**, **Focus**, **Limits**, **Friends**, and **Usage**; replaced "Circle" with **Friends**; moved technical details into compact **Help / How this works** dialogs; and made every visible Rely paper-rocket mark tap to return **Home** without ending an active focus session.
+  - **Core Fixes & Policy Enhancements (Latest):**
+    - **Daily App Limits Enforcement:** Removed silent YouTube Learning bypass on daily limits, fixed `getCurrentForegroundPackage()` lookback + pause/screen-off tracking, auto-enabled monitoring when limits are enabled, and separated Usage Access, Overlay, and Floating Counter states.
+    - **Unified Shorts + Reels Counter & Floating Reminders:** Replaced Off/Estimate choices and `minutes * 2` with one `Shorts + Reels (Est.)` counter from `UsageEvents` visits + dwell bursts, movable Paper Rocket counter chip over YouTube/Instagram, and brief dismissible `"Stop the Shorts"` / `"Stop the Reels"` reminders + side markers at 50–350 (memes removed).
+    - **Focus Floating Timer & Full App Picker:** Movable Paper Rocket focus timer chip over other apps + progress markers, simple completion/milestone notes (no memes), and removed the 30-app cap so all installed apps appear in the picker.
+    - **Strong Unlock After Screen-Off During Focus:** Added Android Device Admin's `force-lock` policy and call `DevicePolicyManager.lockNow()` on the screen-off event only while an unpaused Focus phase is active. Android then requires the phone credential (PIN, pattern, or password) for the next unlock; Rely does not attempt owner-restricted biometric keyguard flags. If Android rejects the permission, the setting turns off and directs the user to deactivate/reactivate Rely Device Admin.
 
 ## Building & Installing Android Debug APK (Windows)
 Ensure `ANDROID_HOME` points to your Android SDK and `JAVA_HOME` points to JDK 17–21 (e.g., `jbr-21.0.11`):
